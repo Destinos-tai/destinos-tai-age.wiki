@@ -11,32 +11,32 @@ Bienvenido a la Wiki colaborativa de **Destinos TAI AGE**. Aquí encontrarás in
 
 | Siglas | Ministerio / Organismo | Estado |
 | :--- | :--- | :---: |
-| **AEPD** | [Agencia Española de Protección de Datos](AEPD) | 🟡 En construcción |
-| **CIS** | [Centro de Investigaciones Sociológicas](CIS) | 🟡 En construcción |
-| **CSIC** | [Consejo Superior de Investigaciones Científicas](CSIC) | 🟡 En construcción |
-| **CSN** | [Consejo de Seguridad Nuclear](CSN) | 🟡 En construcción |
-| **DEFENSA** | [Ministerio de Defensa](DEFENSA) | 🟡 En construcción |
+| **AEPD** | [Agencia Española de Protección de Datos](AEPD) | 🟢 |
+| **CIS** | [Centro de Investigaciones Sociológicas](CIS) | 🟢 |
+| **CSIC** | [Consejo Superior de Investigaciones Científicas](CSIC) | 🟢 |
+| **CSN** | [Consejo de Seguridad Nuclear](CSN) | 🟢 |
+| **DEFENSA** | [Ministerio de Defensa](DEFENSA) | 🟢 |
 | **HACIENDA** | [Ministerio de Hacienda](HACIENDA) | 🟡 En construcción |
-| **IGUALDAD** | [Ministerio de Igualdad](IGUALDAD) | 🟡 En construcción |
-| **INTERIOR** | [Ministerio del Interior](INTERIOR) | 🟡 En construcción |
-| **MAEC** | [Ministerio de Asuntos Exteriores, Unión Europea y Cooperación](MAEC) | 🟡 En construcción |
-| **MAPA** | [Ministerio de Agricultura, Pesca y Alimentación](MAPA) | 🟡 En construcción |
-| **MCU** | [Ministerio de Cultura](MCU) | 🟡 En construcción |
-| **MDSCA** | [Ministerio de Derechos Sociales, Consumo y Agenda 2030](MDSCA) | 🟡 En construcción |
-| **MEFPYD** | [Ministerio de Educación, Formación Profesional y Deportes](MEFPYD) | 🟡 En construcción |
-| **MICIU** | [Ministerio de Ciencia, Innovación y Universidades](MICIU) | 🟡 En construcción |
-| **MINECO** | [Ministerio de Economía, Comercio y Empresa](MINECO) | 🟡 En construcción |
-| **MINTUR** | [Ministerio de Industria y Turismo](MINTUR) | 🟡 En construcción |
-| **MISAN** | [Ministerio de Sanidad](MISAN) | 🟡 En construcción |
+| **IGUALDAD** | [Ministerio de Igualdad](IGUALDAD) | 🟢 |
+| **INTERIOR** | [Ministerio del Interior](INTERIOR) | 🟢 |
+| **MAEC** | [Ministerio de Asuntos Exteriores, Unión Europea y Cooperación](MAEC) | 🟢 |
+| **MAPA** | [Ministerio de Agricultura, Pesca y Alimentación](MAPA) | 🟢 |
+| **MCU** | [Ministerio de Cultura](MCU) | 🟢|
+| **MDSCA** | [Ministerio de Derechos Sociales, Consumo y Agenda 2030](MDSCA) | 🟢|
+| **MEFPYD** | [Ministerio de Educación, Formación Profesional y Deportes](MEFPYD) | 🟢|
+| **MICIU** | [Ministerio de Ciencia, Innovación y Universidades](MICIU) | 🟢 |
+| **MINECO** | [Ministerio de Economía, Comercio y Empresa](MINECO) | 🟢 |
+| **MINTUR** | [Ministerio de Industria y Turismo](MINTUR) | 🟢 |
+| **MISAN** | [Ministerio de Sanidad](MISAN) | 🟢 |
 | **MISSM** | [Ministerio de Inclusión, Seguridad Social y Migraciones](MISSM) | 🟡 En construcción |
-| **MITECO** | [Ministerio para la Transición Ecológica y el Reto Demográfico](MITECO) | 🟡 En construcción |
-| **MITES** | [Ministerio de Trabajo y Economía Social](MITES) | 🟡 En construcción |
-| **MITMS** | [Ministerio de Transportes y Movilidad Sostenible](MITMS) | 🟡 En construcción |
-| **MIVAU** | [Ministerio de Vivienda y Agenda Urbana](MIVAU) | 🟡 En construcción |
-| **MJUI** | [Ministerio de Juventud e Infancia](MJUI) | 🟡 En construcción |
-| **MPJC** | [Ministerio de la Presidencia, Justicia y Relaciones con las Cortes](MPJC) | 🟡 En construcción |
-| **MPT** | [Ministerio de Política Territorial y Memoria Democrática](MPT) | 🟡 En construcción |
-| **MTDF** | [Ministerio para la Transformación Digital y de la Función Pública](MTDF) | 🟡 En construcción |
+| **MITECO** | [Ministerio para la Transición Ecológica y el Reto Demográfico](MITECO) | 🟢 |
+| **MITES** | [Ministerio de Trabajo y Economía Social](MITES) | 🟢 |
+| **MITMS** | [Ministerio de Transportes y Movilidad Sostenible](MITMS) | 🟢 |
+| **MIVAU** | [Ministerio de Vivienda y Agenda Urbana](MIVAU) | 🟢 |
+| **MJUI** | [Ministerio de Juventud e Infancia](MJUI) | 🟢 |
+| **MPJC** | [Ministerio de la Presidencia, Justicia y Relaciones con las Cortes](MPJC) | 🟢 |
+| **MPT** | [Ministerio de Política Territorial y Memoria Democrática](MPT) | 🟢 |
+| **MTDF** | [Ministerio para la Transformación Digital y de la Función Pública](MTDF) | 🟢 |
 
 ---
 
