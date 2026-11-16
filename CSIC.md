@@ -31,12 +31,15 @@ Ficha informativa basada en las indicaciones de la Secretaría General Adjunta d
 ---
 
 ## 💶 Retribuciones y Productividades
-* **Salario base de entrada:** En torno a **21.728,70 € brutos anuales** (puesto base de entrada).
-* **Productividad por tardes:** 
+*Reguladas mediante instrucción interna del organismo (sujetas a disponibilidad presupuestaria).*
+
+- **Salario base de entrada:** En torno a **21.728,70 € brutos anuales** (puesto base de entrada).
+- **Productividad por tardes:** 
   * Consiste en la realización de 2 tardes semanales para completar 40 horas de trabajo efectivo.
-  * Su cuantía asciende a **325 € brutos al mes**. 
-  * No se concede de forma automática el primer mes, sino que depende de la validación del superior y de las disponibilidades presupuestarias del departamento.
-* **Productividad por objetivos (variables / "bufandas"):** Pagas de carácter variable repartidas de forma discrecional según rendimiento y presupuesto anual (referencias de ejercicios anteriores sitúan esta cantidad en torno a los **2.082 € - 2.900 €**).
+  * Su cuantía se sitúa entre **325 € y 390 € brutos al mes**. 
+  * No se concede de forma automática el primer mes, sino que requiere autorización expresa y depende de las disponibilidades presupuestarias del departamento (acceso muy restringido actualmente).
+- **Productividad de verano ("bikini"):** Paga abonada en **julio**, con una asignación variable según el grupo profesional y el centro de destino (para un puesto TAI suele rondar los **800 € brutos**).
+- **Productividad por objetivos (variables / "bufandas"):** Pagas de carácter variable repartidas de forma discrecional en **diciembre** según rendimiento y presupuesto anual (referencias de ejercicios anteriores sitúan esta cantidad en torno a los **2.082 € - 2.900 €**).
 
 ---
 
