@@ -32,9 +32,12 @@ El ecosistema TIC del ministerio se divide principalmente en dos grandes bloques
   * Franja flexible de entrada (desde las 7:00h / 7:30h) y salida por la tarde (hasta las 19:30h en invierno).   
   * Cortesía: Se disponen de 2,5 horas de cortesía semanales. El sistema de fichaje oficial se realiza mediante tarjetas/tornos y la aplicación TRAMA (también para teletrabajo).   
 * **Jornada de Verano:** Jornada intensiva (generalmente de 6,5 horas diarias entre el 15 de junio y el 15 de septiembre, ampliable desde el 1 de junio por el Plan Concilia para menores de 14 años o dependientes).   
-* **Teletrabajo (TT):**
-  * La norma general en la GISS y SGTIC contempla habitualmente 1 día de teletrabajo a la semana (con opciones de combinarlo con alguna tarde en remoto según el departamento).   
-  * Se suele conceder de forma rápida tras superar el periodo inicial de adaptación/formación (habitualmente entre el primer y el tercer mes).   
+
+* **Teletrabajo (TT) *(Actualizado a 2026)*:**
+  * **Régimen general actual (2 días/semana):** Tanto en Servicios Centrales (GISS y SGTIC) como en las UPIs provinciales se aplican habitualmente **2 días de teletrabajo a la semana** (con opciones de combinarlo con alguna tarde en remoto según el departamento).
+  * **Alineación entre UPIs y Gerencia:** Las UPIs están alineadas con el marco general de la GISS en materia de horarios y teletrabajo —siendo diferente únicamente a nivel de productividad—, con casos confirmados de 2 días semanales en provincias como **Jaén, Cádiz, Sevilla o Navarra**.
+  * **Posibles excepciones / referencia previa (1 día/semana):** Según reportes de promociones anteriores y distintas unidades, es posible que en algunos centros concretos o puestos de soporte presencial estricto aún se mantenga el esquema de **1 día semanal**.
+  * **Periodo de carencia:** Se suele conceder de forma rápida tras superar el periodo inicial de adaptación/formación (habitualmente entre el primer y el tercer mes desde la incorporación).
 
 ## 💶 4. Retribuciones y Productividades
 
