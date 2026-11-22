@@ -26,7 +26,7 @@ Bienvenido a la Wiki colaborativa de **Destinos TAI AGE**. Aquí encontrarás in
 | **MINECO** | [Ministerio de Economía, Comercio y Empresa](MINECO) | 🟢 |
 | **MINTUR** | [Ministerio de Industria y Turismo](MINTUR) | 🟢 |
 | **MISAN** | [Ministerio de Sanidad](MISAN) | 🟢 |
-| **MISSM** | [Ministerio de Inclusión, Seguridad Social y Migraciones](MISSM) | 🟡 En construcción |
+| **MISSM** | [Ministerio de Inclusión, Seguridad Social y Migraciones](MISSM) | 🟢 |
 | **MITECO** | [Ministerio para la Transición Ecológica y el Reto Demográfico](MITECO) | 🟢 |
 | **MITES** | [Ministerio de Trabajo y Economía Social](MITES) | 🟢 |
 | **MITMS** | [Ministerio de Transportes y Movilidad Sostenible](MITMS) | 🟢 |
