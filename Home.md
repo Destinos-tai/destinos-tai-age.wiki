@@ -1,10 +1,8 @@
 # 🏛️ Índice de Ministerios y Organismos (TAI - AGE)
 
-Bienvenido a la Wiki colaborativa de **Destinos TAI AGE**. Aquí encontrarás información recopilada por compañeros sobre ubicaciones, teletrabajo, horarios, retribuciones y ambiente de trabajo en cada destino.
+Bienvenido a la Wiki colaborativa de **Destinos TAI AGE**. Aquí encontrarás información recopilada por compañeros sobre ubicaciones, teletrabajo, horarios, retribuciones y tecnologías de trabajo en cada destino.
 
-> **¿Cómo navegar?** Haz clic en el enlace de cualquier Ministerio u Organismo para ver su ficha detallada (SGs, Organismos Autónomos, sedes y condiciones).
-> **¿Quieres aportar o corregir datos?** Abre una **[Issue en el repositorio](../../issues/new)** indicando el organismo y la información a añadir.
-
+> 💡 **¿Primera vez por aquí?** En la [portada principal del repositorio](https://github.com/Destinos-tai/destinos-tai-age) tienes toda la información sobre **el porqué de este proyecto** (sin filtros ni muros de acceso), **preguntas frecuentes (FAQ)** sobre notas, siguientes pasos y preparación, el **aviso sobre la jornada de 35 horas**, formas de colaborar (incluso de forma anónima) y cómo clonar la Wiki en local.
 ---
 
 ## 📋 Listado de Organismos y Ministerios
