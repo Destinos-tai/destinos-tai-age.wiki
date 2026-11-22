@@ -25,6 +25,9 @@ Si cuentas con base técnica previa en informática, experiencia estudiando opos
 
 > ⚠️ **Aviso sobre el grupo asociado a estos apuntes:** Aunque el material de la carpeta puede resultar útil como punto de partida o consulta si vas por libre, **conviene andarse con pies de plomo si decides entrar en el grupo de Telegram vinculado a su administración**. Dicho chat aplica una moderación muy rígida y arbitraria (sanciones automáticas por preguntas básicas, normas desproporcionadas y bloqueo de información), por lo que es recomendable utilizar el material de forma independiente y contrastar siempre los datos oficiales directamente en el INAP o en fuentes abiertas.
 
+<img width="1020" height="518" alt="image" src="https://github.com/user-attachments/assets/c65090e7-c9c6-4953-a77d-cb5d8cc5978a" />
+
+
 ## 💡 Recomendaciones antes de elegir preparador o material
 
 1. **Verifica la actualización normativa:** En el bloque de Legislación y Administración Electrónica es imprescindible asegurarse de que el material o el preparador incorpora las últimas reformas vigentes.
