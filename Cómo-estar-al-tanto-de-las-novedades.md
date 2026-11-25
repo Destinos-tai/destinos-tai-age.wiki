@@ -1,58 +1,43 @@
-# 🗺️ Estimación de siguientes pasos (Post-lista de aprobados)
+# ❓ ¿Han salido las notas? ¿Cuándo será la próxima convocatoria?
 
-La lista publicada por el tribunal es solo el primer paso; todavía queda el trámite oficial antes de elegir plaza. Basándonos en convocatorias anteriores (como TAI 2020-2022 y procesos paralelos de C2), esta es la hoja de ruta habitual.
-
-> **Referencia de proceso paralelo:** El seguimiento de procesos de C2 puede servir como orientación orientativa de ritmos y publicaciones.
->
-> <img width="1019" height="1068" alt="Referencia del proceso de C2" src="https://github.com/user-attachments/assets/0687c60a-b98e-4e9b-bfeb-1d5d79518050" />
+Guía rápida para saber en qué punto está el proceso actual, cómo recibir alertas automáticas sin depender de los grupos de chat y qué plazos esperar para la próxima convocatoria de **TAI (AGE)**.
 
 ---
 
-## 1. El punto en el que estamos ahora
+## 📢 ¿Han salido ya las notas o listas? (Cómo seguir las novedades)
 
-- **Seguir la web del INAP:** La lista actual no supone el nombramiento definitivo. Existen **844 plazas** y los listados publicados junto con las plantillas definitivas de respuestas incluyen este año **904 opositores**, por lo que el INAP deberá resolver los empates correspondientes.
+Si quieres enterarte al instante de cualquier novedad del proceso actual (notas, plantillas, listas de aprobados o destinos), no hace falta estar pendiente de chats frenéticos ni preguntar cada día:
 
-Esto es lo último que se publicó:
-
-<img width="879" height="447" alt="Captura de plantillas definitivas y listados en el INAP" src="https://github.com/user-attachments/assets/4a2d6b5d-1099-464d-a940-d1496b635169" />
-
----
-
-## 2. Publicación del listado definitivo
-
-- **Fecha estimada:** Primera quincena de diciembre (sujeta a los ritmos de publicación de las plantillas definitivas, sin margen de certeza absoluta).
-
-Cuando se publique el listado definitivo de aprobados —tras resolver empates—, aparecerá un enlace específico en la página del proceso dentro del portal del INAP.
-
-*Ejemplo del enlace de la convocatoria anterior, esto es lo que estamos esperando que se publique:*
-
-<img width="1592" height="121" alt="Ejemplo de enlace al listado definitivo de aprobados" src="https://github.com/user-attachments/assets/432132cb-bc8f-4101-80d1-f477c3ef48ae" />
-
-A partir de ahí, se abre un plazo de **20 días hábiles** para aportar la documentación solicitada. Una vez concluido ese plazo, el INAP revisará la documentación y, si todo está correcto, trasladará el expediente a Función Pública, que suele tardar alrededor de dos meses en publicar la oferta de destinos.
+- **Si ya has hecho el examen y esperas lista definitiva o destinos:** Consulta la hoja de ruta detallada en [Estimación de siguientes pasos (Post-lista de aprobados)](ENLACE_PAGINA_1).
+- **Para recibir alertas automáticas en el móvil:** Únete a estos canales y bots de Telegram que rastrean el BOE y las sedes oficiales y avisan en cuanto se publica una resolución:
+  - 🤖 **[Notificaciones TAI / GSI / CSSTIAE](https://t.me/Notificaciones_TAI_GSI_CSSTIAE)** — Alertas enfocadas específicamente en los cuerpos TIC de la Administración del Estado (listas, notas, plantillas y nombramientos).
+  - 🤖 **[Oposiciones de AGE](https://t.me/oposicionesdeage)** — Seguimiento general de publicaciones en el BOE y convocatorias de la Administración General del Estado (OEP, apertura de instancias y resoluciones generales).
 
 ---
 
-## 3. Oferta de destinos (aprox. dos meses después, estimado en febrero-abril)
+## ⏳ ¿Cuándo será la próxima convocatoria?
 
-Aunque las URLs definitivas cambian en cada convocatoria, los enlaces de procesos anteriores permiten comprobar **cómo funciona la aplicación de solicitud de puestos** y qué estructura siguen las instrucciones.
+Aunque las fechas exactas dependen de la publicación en el BOE, la Administración General del Estado sigue un ciclo administrativo habitual tras aprobarse la Oferta de Empleo Público (OEP):
 
-*Ejemplo del aviso de la convocatoria anterior con la URL de destinos:*
+1. **Publicación de la OEP en el BOE (Primavera – Verano):** El Consejo de Ministros aprueba el número total de plazas autorizadas. **Todavía no abre el plazo de inscripción.**
+2. **Convocatoria y apertura de instancias (Finales de año – Principios del siguiente):** En teoría, la convocatoria debería publicarse dentro del **mismo año natural** en el que se aprueba la OEP, aunque en la práctica no siempre se cumple al 100 % y puede retrasarse unos meses.
+   - Una vez publicada en el BOE, se abren **20 días hábiles** para echar la instancia telemática a través del portal **IPS** (*Inscripción en Pruebas Selectivas*) y abonar la tasa.
+3. **Listas de admitidos y fecha de examen (1,5 a 3 meses después):** Se publican las listas provisionales (10 días hábiles para subsanar) y, junto a las definitivas, se confirma la **fecha, hora y sede del examen**.
+4. **Celebración del examen (3 a 7 meses tras la convocatoria):** La media habitual es de unos **6 meses** desde que sale la convocatoria en el BOE (de hecho, las convocatorias recientes ya incluyen la fecha prevista del ejercicio en su propia resolución).
 
-<img width="841" height="223" alt="Ejemplo del aviso con enlace a destinos" src="https://github.com/user-attachments/assets/b9a69a59-882c-4e94-b4de-14b38d413fcf" />
-
-- **Portal general de seguimiento (Ejemplo TAI 2020-2022):** [Ver página en Función Pública](https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/tais-2020--2021-y-2022)
-- **Instrucciones para dar de alta y ordenar los puestos:** [Ver guía de petición de vacantes](https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/instrucciones-peticion-vacantes-)
+> 💡 **Consejo clave si vas a empezar:** No esperes a que salga la convocatoria en el BOE para ponerte a estudiar. Cuando se abre el plazo de instancias apenas quedan unos meses para el examen; la base del temario (especialmente Desarrollo y Sistemas/Redes) hay que construirla **antes**. *(Requisito: título de Bachiller, Técnico de FP de Grado Medio o equivalente antes de que cierre el plazo de instancias).*
 
 ---
 
-## 4. Publicación del BOE de nombramientos (aprox. dos meses después)
+## 📊 Histórico de Plazas y Ratio de Presentados (Turno Libre)
 
-- **Horquilla orientativa:** En un escenario muy favorable, alrededor de **abril**; si el trámite se alarga, puede irse hasta **septiembre** (los plazos administrativos de este tramo son difíciles de anticipar con precisión).
+Para hacerte una idea de la competencia real de cara a la próxima convocatoria, conviene fijarse en los **aspirantes realmente presentados al examen** (y no solo en las instancias echadas):
 
-El nombramiento como funcionario de carrera se publica en el BOE y se enlaza en la página del proceso del INAP.
+| Convocatoria (OEP) | Plazas Turno Libre | Aspirantes Presentados | Ratio Real (Presentados / Plaza) | Notas del proceso |
+| :--- | :--- | :--- | :--- | :--- |
+| **OEP 2021-2022** | ~1.700+ | ~5.038 | **~2,96** | Convocatoria extraordinaria por acumulación de ofertas; ratio históricamente baja. |
+| **OEP 2023-2024** | ~1.100+ | ~6.500 | **~5,90** | Estabilización del ritmo ordinario de convocatoria. |
+| **OEP 2025 (Examen 2026)** | 844 | 8.134 | **~9,63** | Mayor afluencia de opositores presentados frente a una oferta más ajustada. |
+| **OEP 2026 (Próxima)** | ~1.000 *(est.)* | *Pendiente* | *Pendiente* | Previsión al alza respecto a la convocatoria anterior. |
 
-<img width="1561" height="172" alt="Ejemplo de publicación del BOE de nombramientos" src="https://github.com/user-attachments/assets/6d196bc5-456a-4c0e-a8be-540de006062d" />
-
-Una vez publicado este BOE, los plazos para la toma de posesión / incorporación son:
-- **15 días** si el destino está en la **misma provincia** en la que estás empadronado.
-- **30 días** si el destino está en una **provincia diferente**.
+> **Nota sobre las ratios:** Aunque la ratio haya subido de ~3 a ~9,6 presentados por plaza, un porcentaje significativo de los asistentes acude sin el temario completo o a probar suerte. Quien lleva una preparación constante sigue teniendo opciones reales.
