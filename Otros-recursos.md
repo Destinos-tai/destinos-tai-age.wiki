@@ -28,6 +28,6 @@ Directorio abierto de repositorios, visualizadores de plazas y herramientas grat
 
 ## 🌐 Seguimiento Oficial y Consulta de Plazas (Sin intermediarios)
 
-- **[Portal del INAP](https://www.inap.es/)** *(Procesos Selectivos > Cuerpo de Técnicos Auxiliares de Informática)*: Publicación oficial de convocatorias, listas de admitidos, notas de corte, plantillas de respuestas y llamamientos para TAI y GSI.
+- **[Portal del INAP](https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado)** *(Procesos Selectivos > Cuerpo de Técnicos Auxiliares de Informática)*: Publicación oficial de convocatorias, listas de admitidos, notas de corte, plantillas de respuestas y llamamientos para TAI y GSI.
 - **[BOE (Boletín Oficial del Estado)](https://www.boe.es/)**: Convocatorias anuales, nombramientos como funcionarios de carrera y resoluciones de adjudicación de destinos.
 - **[Portal de la Transparencia (RPT)](https://www.rptage.com/)**: Consulta pública de las Relaciones de Puestos de Trabajo vigentes de cada ministerio y organismo autónomo (niveles, complementos específicos, ubicación y forma de provisión).
