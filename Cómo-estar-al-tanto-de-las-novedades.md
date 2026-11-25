@@ -8,7 +8,7 @@ Guía rápida para saber en qué punto está el proceso actual, cómo recibir al
 
 Si quieres enterarte al instante de cualquier novedad del proceso actual (notas, plantillas, listas de aprobados o destinos), no hace falta estar pendiente de chats frenéticos ni preguntar cada día:
 
-- **Si ya has hecho el examen y esperas lista definitiva o destinos:** Consulta la hoja de ruta detallada en [Estimación de siguientes pasos (Post-lista de aprobados)](../Estimación-de-fechas-de-todo-el-proceso).
+- **Si ya has hecho el examen y esperas lista definitiva o destinos:** Consulta la hoja de ruta detallada en [Estimación de siguientes pasos (Post-lista de aprobados)](../wiki/Estimación-de-fechas-de-todo-el-proceso).
 - **Para recibir alertas automáticas en el móvil:** Únete a estos canales y bots de Telegram que rastrean el BOE y las sedes oficiales y avisan en cuanto se publica una resolución:
   - 🤖 **[Notificaciones TAI / GSI / CSSTIAE](https://t.me/Notificaciones_TAI_GSI_CSSTIAE)** — Alertas enfocadas específicamente en los cuerpos TIC de la Administración del Estado (listas, notas, plantillas y nombramientos).
   - 🤖 **[Oposiciones de AGE](https://t.me/oposicionesdeage)** — Seguimiento general de publicaciones en el BOE y convocatorias de la Administración General del Estado (OEP, apertura de instancias y resoluciones generales).
