@@ -16,7 +16,6 @@ Contactos directos en Telegram:
 - [@javierinn](https://t.me/javierinn) *(ForjaTIC)*
 - [@ggarridoluque](https://t.me/ggarridoluque)
 - [@EliasRodriguez](https://t.me/EliasRodriguez)
-- [@Javiergdelaf](https://t.me/Javiergdelaf)
 - [@Danivf16](https://t.me/Danivf16)
 
 ---
