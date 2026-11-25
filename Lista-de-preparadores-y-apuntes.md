@@ -36,4 +36,4 @@ Si cuentas con base técnica previa en informática o disciplina para organizart
 
 1. **Comprueba que esté actualizado:** En el bloque de Legislación y Administración Electrónica asegúrate de que el temario incorpora las últimas reformas vigentes.
 2. **Pide una muestra antes de pagar:** Solicita un tema de ejemplo o cómo enfocan los simulacros (especialmente el supuesto práctico) antes de comprometerte mensualmente.
-3. **Apóyate en exámenes oficiales y recursos abiertos:** Complementa cualquier temario con exámenes de convocatorias anteriores y herramientas de test disponibles en [Otros Repositorios, Herramientas y Recursos Abiertos](ENLACE_PAGINA_4).
+3. **Apóyate en exámenes oficiales y recursos abiertos:** Complementa cualquier temario con exámenes de convocatorias anteriores y herramientas de test disponibles.
