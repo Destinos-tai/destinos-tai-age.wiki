@@ -19,11 +19,11 @@ Si quieres enterarte al instante de cualquier novedad del proceso actual (notas,
 
 Aunque las fechas exactas dependen de la publicación en el BOE, la Administración General del Estado sigue un ciclo administrativo habitual tras aprobarse la Oferta de Empleo Público (OEP):
 
-1. **Publicación de la OEP en el BOE (Primavera – Verano):** El Consejo de Ministros aprueba el número total de plazas autorizadas. **Todavía no abre el plazo de inscripción.**
+1. **Publicación de la OEP en el BOE (Primavera – Verano):** El Consejo de Ministros aprueba el número total de plazas autorizadas. **Todavía no abre el plazo de inscripción.** https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9946
 2. **Convocatoria y apertura de instancias (Finales de año – Principios del siguiente):** En teoría, la convocatoria debería publicarse dentro del **mismo año natural** en el que se aprueba la OEP, aunque en la práctica no siempre se cumple al 100 % y puede retrasarse unos meses.
    - Una vez publicada en el BOE, se abren **20 días hábiles** para echar la instancia telemática a través del portal **IPS** (*Inscripción en Pruebas Selectivas*) y abonar la tasa.
 3. **Listas de admitidos y fecha de examen (1,5 a 3 meses después):** Se publican las listas provisionales (10 días hábiles para subsanar) y, junto a las definitivas, se confirma la **fecha, hora y sede del examen**.
-4. **Celebración del examen (3 a 7 meses tras la convocatoria):** La media habitual es de unos **6 meses** desde que sale la convocatoria en el BOE (de hecho, las convocatorias recientes ya incluyen la fecha prevista del ejercicio en su propia resolución).
+4. **Celebración del examen (3 a 7 meses tras la convocatoria):** La media habitual es de unos **6 meses** desde que sale la convocatoria en el BOE (de hecho, las convocatorias recientes ya incluyen la fecha prevista del ejercicio en su propia resolución). Se espera en mayo, estudia como si fuera en mayo, si luego es más tarde, tiempo que ganas
 
 > 💡 **Consejo clave si vas a empezar:** No esperes a que salga la convocatoria en el BOE para ponerte a estudiar. Cuando se abre el plazo de instancias apenas quedan unos meses para el examen; la base del temario (especialmente Desarrollo y Sistemas/Redes) hay que construirla **antes**. *(Requisito: título de Bachiller, Técnico de FP de Grado Medio o equivalente antes de que cierre el plazo de instancias).*
 
