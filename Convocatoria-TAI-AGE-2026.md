@@ -2,7 +2,7 @@
 
 Guía de referencia rápida sobre las **novedades y cambios** de la convocatoria 2026 respecto a la promoción anterior (`BOE-A-2025-26262`, de 22 de diciembre de 2025) para el **Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado** (turno libre).
 
-* **Publicación oficial:** Boletín Oficial del Estado (BOE) Núm. 294, jueves 26 de noviembre de 2026, Sec. II.B, págs. 161017–161019.
+* **Publicación oficial:** Boletín Oficial del Estado (BOE) Núm. 294, jueves 26 de noviembre de 2026. https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24839.pdf
 * **Enlace oficial en sede electrónica del INAP:** [Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado — Ingreso libre (Convocatoria 2026)](https://sede.inap.gob.es/es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado-ingreso-libre-convocatoria-2026)
 
 ---
