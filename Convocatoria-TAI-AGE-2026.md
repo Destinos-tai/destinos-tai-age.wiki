@@ -1,4 +1,4 @@
-# Convocatoria TAI AGE 2026 — Ingreso Libre (Código 1188)
+# Convocatoria TAI AGE 2026
 
 Guía de referencia rápida sobre las **novedades y cambios** de la convocatoria 2026 respecto a la promoción anterior (`BOE-A-2025-26262`, de 22 de diciembre de 2025) para el **Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado** (turno libre).
 
@@ -88,9 +88,3 @@ Se omiten los 28 temas que permanecen idénticos a la convocatoria anterior (`BO
   > Administración de servidores de correo electrónico y sus protocolos. Administración de contenedores y microservicios. **Cloud Computing. IaaS, PaaS, SaaS. Nubes privadas, públicas e híbridas.**
 
 *(Los temas 1, 2 y 4 a 10 del Bloque IV no sufren cambios respecto a 2025).*
-
----
-
-## 5. Referencia documental
-
-Todos los datos proceden directamente del texto oficial publicado en el BOE (`BOE-A-2026-24839`, págs. 161017–161019) y en la sede electrónica del INAP, contrastados frente al Anexo V de la convocatoria anterior (`BOE-A-2025-26262`).
