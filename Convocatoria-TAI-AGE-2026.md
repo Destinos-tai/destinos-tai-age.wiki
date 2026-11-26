@@ -9,7 +9,7 @@ Guía de referencia rápida sobre las **novedades y cambios** de la convocatoria
 
 ## 1. Resumen de novedades frente a la convocatoria anterior (2025 vs. 2026)
 
-| Aspecto | Convocatoria anterior (`BOE-A-2025-26262`) | **Convocatoria 2026 (`BOE-A-2026-24839`)** |
+|  | Convocatoria anterior (`BOE-A-2025-26262`) | **Convocatoria 2026 (`BOE-A-2026-24839`)** |
 | :--- | :--- | :--- |
 | **Plazas convocadas (Turno libre)** | 1.030 plazas (844 general + 186 discapacidad) | **1.103 plazas** (**920** acceso general + **183** discapacidad $\ge 33\%$) |
 | **Supuesto práctico (2.ª parte)** | Elegir entre dos supuestos correspondientes a los **Bloques III y IV** | **NOVEDAD:** Elegir entre dos supuestos correspondientes a los **Bloques II y III** o bien **Bloques II y IV**, respectivamente |
@@ -50,16 +50,6 @@ El proceso de selección mantiene el **ejercicio único** de **120 minutos** con
     * **Opción 1:** **Bloques II y III** del programa.
     * **Opción 2:** **Bloques II y IV** del programa.
   * El **Bloque II (Tecnología básica)** pasa a ser materia evaluable en ambas opciones del supuesto práctico (20 preguntas + 5 de reserva).
-* **Aviso sobre marcas y anulación:** no se corregirá la segunda parte si no se señala el supuesto elegido, si se señalan ambos o si la marca no es válida conforme a las instrucciones del dorso de la hoja de respuestas (**Anexo XI**).
-
-### 3.2. Criterios de desempate en la calificación final (0 a 100 puntos)
-
-1. Mayor **puntuación directa** obtenida en la **segunda parte**.
-2. Mayor número de **respuestas correctas** obtenidas en la **segunda parte**.
-3. Mayor número de **respuestas correctas** obtenidas en la **primera parte**.
-4. Menor número de **contestaciones erróneas** realizadas en la **segunda parte**.
-5. Menor número de **contestaciones erróneas** realizadas en la **primera parte**.
-6. De persistir el empate, orden de actuación indicado en los puntos 8.1 y 8.2 de las normas comunes.
 
 ---
 
