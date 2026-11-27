@@ -28,7 +28,7 @@ Si cuentas con base técnica previa en informática o disciplina para organizart
 
 > ⚠️ **Aviso sobre el grupo de Telegram asociado:** Aunque el material de Drive es útil como punto de partida si vas por libre, **ten precaución si entras en el chat vinculado a su administración**. Aplica una moderación muy rígida (sanciones automáticas por preguntas básicas y normas estrictas), por lo que conviene usar la carpeta de forma independiente y contrastar siempre los datos oficiales en el INAP.
 >
-> <img width="1020" height="518" alt="Captura sobre la moderación del grupo asociado" src="https://github.com/user-attachments/assets/c65090e7-c9c6-4953-a77d-cb5d8cc5978a" />
+> <img alt="Captura sobre la moderación del grupo asociado" src="https://github.com/user-attachments/assets/c65090e7-c9c6-4953-a77d-cb5d8cc5978a" />
 
 ---
 
