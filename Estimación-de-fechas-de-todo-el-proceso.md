@@ -4,7 +4,7 @@ La lista publicada por el tribunal es solo el primer paso; todavía queda el tr�
 
 > **Referencia de proceso paralelo:** El seguimiento de procesos de C2 puede servir como orientación orientativa de ritmos y publicaciones.
 >
-> <img width="1019" height="1068" alt="Referencia del proceso de C2" src="https://github.com/user-attachments/assets/0687c60a-b98e-4e9b-bfeb-1d5d79518050" />
+> <img alt="Referencia del proceso de C2" src="https://github.com/user-attachments/assets/0687c60a-b98e-4e9b-bfeb-1d5d79518050" />
 
 ---
 
@@ -14,7 +14,7 @@ La lista publicada por el tribunal es solo el primer paso; todavía queda el tr�
 
 Esto es lo último que se publicó:
 
-<img width="879" height="447" alt="Captura de plantillas definitivas y listados en el INAP" src="https://github.com/user-attachments/assets/4a2d6b5d-1099-464d-a940-d1496b635169" />
+<img alt="Captura de plantillas definitivas y listados en el INAP" src="https://github.com/user-attachments/assets/4a2d6b5d-1099-464d-a940-d1496b635169" />
 
 ---
 
@@ -26,7 +26,7 @@ Cuando se publique el listado definitivo de aprobados —tras resolver empates�
 
 *Ejemplo del enlace de la convocatoria anterior, esto es lo que estamos esperando que se publique:*
 
-<img width="1592" height="121" alt="Ejemplo de enlace al listado definitivo de aprobados" src="https://github.com/user-attachments/assets/432132cb-bc8f-4101-80d1-f477c3ef48ae" />
+<img alt="Ejemplo de enlace al listado definitivo de aprobados" src="https://github.com/user-attachments/assets/432132cb-bc8f-4101-80d1-f477c3ef48ae" />
 
 A partir de ahí, se abre un plazo de **20 días hábiles** para aportar la documentación solicitada. Una vez concluido ese plazo, el INAP revisará la documentación y, si todo está correcto, trasladará el expediente a Función Pública, que suele tardar alrededor de dos meses en publicar la oferta de destinos.
 
@@ -38,7 +38,7 @@ Aunque las URLs definitivas cambian en cada convocatoria, los enlaces de proceso
 
 *Ejemplo del aviso de la convocatoria anterior con la URL de destinos:*
 
-<img width="841" height="223" alt="Ejemplo del aviso con enlace a destinos" src="https://github.com/user-attachments/assets/b9a69a59-882c-4e94-b4de-14b38d413fcf" />
+<img alt="Ejemplo del aviso con enlace a destinos" src="https://github.com/user-attachments/assets/b9a69a59-882c-4e94-b4de-14b38d413fcf" />
 
 - **Portal general de seguimiento (Ejemplo TAI 2020-2022):** [Ver página en Función Pública](https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/tais-2020--2021-y-2022)
 - **Instrucciones para dar de alta y ordenar los puestos:** [Ver guía de petición de vacantes](https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/instrucciones-peticion-vacantes-)
@@ -51,7 +51,7 @@ Aunque las URLs definitivas cambian en cada convocatoria, los enlaces de proceso
 
 El nombramiento como funcionario de carrera se publica en el BOE y se enlaza en la página del proceso del INAP.
 
-<img width="1561" height="172" alt="Ejemplo de publicación del BOE de nombramientos" src="https://github.com/user-attachments/assets/6d196bc5-456a-4c0e-a8be-540de006062d" />
+<img alt="Ejemplo de publicación del BOE de nombramientos" src="https://github.com/user-attachments/assets/6d196bc5-456a-4c0e-a8be-540de006062d" />
 
 Una vez publicado este BOE, los plazos para la toma de posesión / incorporación son:
 - **15 días** si el destino está en la **misma provincia** en la que estás empadronado.
