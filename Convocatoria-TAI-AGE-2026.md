@@ -96,7 +96,7 @@ https://ips.redsara.es/IPSC/secure/buscarConvocatorias
 
 Puedes encontrar la convocatoria filtrando por `"aux. de informática"`.
 
-<img width="1205" height="615" alt="image" src="https://github.com/user-attachments/assets/e576402e-3703-4cc2-b556-19c1361a9574" />
+<img alt="image" src="https://github.com/user-attachments/assets/e576402e-3703-4cc2-b556-19c1361a9574" />
 
 * **Acceso libre:** si aún no eres funcionario de carrera y cumples los requisitos generales y de titulación exigidos en la convocatoria.
 * **Promoción interna:** tal y como explica el EBEP, si ya eres funcionario de carrera (o personal fijo en los términos previstos en la convocatoria) y cumples los requisitos de cuerpo/escala de origen, antigüedad y demás condiciones fijadas en las bases.
