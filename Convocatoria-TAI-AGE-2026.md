@@ -88,3 +88,15 @@ Se omiten los 28 temas que permanecen idénticos a la convocatoria anterior (`BO
   > Administración de servidores de correo electrónico y sus protocolos. Administración de contenedores y microservicios. **Cloud Computing. IaaS, PaaS, SaaS. Nubes privadas, públicas e híbridas.**
 
 *(Los temas 1, 2 y 4 a 10 del Bloque IV no sufren cambios respecto a 2025).*
+## 4. Plazo abierto para inscribirse
+
+En la web del INAP está publicada la URL para inscribirse:
+
+https://ips.redsara.es/IPSC/secure/buscarConvocatorias
+
+Puedes encontrar la convocatoria filtrando por `"aux. de informática"`.
+
+<img width="1205" height="615" alt="image" src="https://github.com/user-attachments/assets/e576402e-3703-4cc2-b556-19c1361a9574" />
+
+* **Acceso libre:** si aún no eres funcionario de carrera y cumples los requisitos generales y de titulación exigidos en la convocatoria.
+* **Promoción interna:** tal y como explica el EBEP, si ya eres funcionario de carrera (o personal fijo en los términos previstos en la convocatoria) y cumples los requisitos de cuerpo/escala de origen, antigüedad y demás condiciones fijadas en las bases.
