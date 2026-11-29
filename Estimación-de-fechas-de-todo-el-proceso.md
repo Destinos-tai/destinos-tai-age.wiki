@@ -22,6 +22,8 @@ Esto es lo último que se publicó: https://sede.inap.gob.es/es/procedimientos-y
 
 - **Fecha estimada:** Primera quincena de diciembre (sujeta a los ritmos de publicación de las plantillas definitivas, sin margen de certeza absoluta).
 
+Si quieres estar al tanto de cuando suceden los eventos, puedes subscribirte a los bots que hay listados en esta pagina: https://github.com/Destinos-tai/destinos-tai-age/wiki/C%C3%B3mo-estar-al-tanto-de-las-novedades, te llegarán notificaciones al móvil cuando suceda algo en el inap
+
 Cuando se publique el listado definitivo de aprobados —tras resolver empates—, aparecerá un enlace específico en la página del proceso dentro del portal del INAP.
 
 *Ejemplo del enlace de la convocatoria anterior, esto es lo que estamos esperando que se publique:*
