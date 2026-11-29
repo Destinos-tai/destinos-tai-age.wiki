@@ -12,7 +12,7 @@ La lista publicada por el tribunal es solo el primer paso; todavía queda el tr�
 
 - **Seguir la web del INAP:** La lista actual no supone el nombramiento definitivo. Existen **844 plazas** y los listados publicados junto con las plantillas definitivas de respuestas incluyen este año **904 opositores**, por lo que el INAP deberá resolver los empates correspondientes.
 
-Esto es lo último que se publicó:
+Esto es lo último que se publicó: https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado-ingreso-libre-convocatoria-2025
 
 <img alt="Captura de plantillas definitivas y listados en el INAP" src="https://github.com/user-attachments/assets/4a2d6b5d-1099-464d-a940-d1496b635169" />
 
