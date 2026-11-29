@@ -8,7 +8,7 @@ La lista publicada por el tribunal es solo el primer paso; todavía queda el tr�
 
 ---
 
-## 1. El punto en el que estamos ahora
+## 1. El punto en el que estamos ahora 🟢 EN CURSO
 
 - **Seguir la web del INAP:** La lista actual no supone el nombramiento definitivo. Existen **844 plazas** y los listados publicados junto con las plantillas definitivas de respuestas incluyen este año **904 opositores**, por lo que el INAP deberá resolver los empates correspondientes.
 
@@ -18,7 +18,7 @@ Esto es lo último que se publicó:
 
 ---
 
-## 2. Publicación del listado definitivo
+## 2. Publicación del listado definitivo 🟡 EN ESPERA
 
 - **Fecha estimada:** Primera quincena de diciembre (sujeta a los ritmos de publicación de las plantillas definitivas, sin margen de certeza absoluta).
 
