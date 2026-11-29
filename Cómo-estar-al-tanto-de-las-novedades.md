@@ -20,8 +20,9 @@ Si quieres enterarte al instante de cualquier novedad del proceso actual (notas,
 Aunque las fechas exactas dependen de la publicación en el BOE, la Administración General del Estado sigue un ciclo administrativo habitual tras aprobarse la Oferta de Empleo Público (OEP):
 
 1. **Publicación de la OEP en el BOE (Primavera – Verano):** El Consejo de Ministros aprueba el número total de plazas autorizadas. **Todavía no abre el plazo de inscripción.** https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9946
-2. **Convocatoria y apertura de instancias (Finales de año – Principios del siguiente):** En teoría, la convocatoria debería publicarse dentro del **mismo año natural** en el que se aprueba la OEP, aunque en la práctica no siempre se cumple al 100 % y puede retrasarse unos meses.
-   - Una vez publicada en el BOE, se abren **20 días hábiles** para echar la instancia telemática a través del portal **IPS** (*Inscripción en Pruebas Selectivas*) y abonar la tasa.
+**Convocatoria y apertura de instancias (🟢 EN CURSO — hasta el 29 de diciembre):**
+   - Ya está abierto el plazo de **20 días hábiles** para presentar la instancia telemática a través del portal **IPS** (*Inscripción en Pruebas Selectivas*) y abonar la tasa correspondiente.
+   - **Fecha límite de inscripción:** **29 de diciembre de 2026** (no lo dejes para el último día por posibles caídas o saturación de la plataforma).
 3. **Listas de admitidos y fecha de examen (1,5 a 3 meses después):** Se publican las listas provisionales (10 días hábiles para subsanar) y, junto a las definitivas, se confirma la **fecha, hora y sede del examen**.
 4. **Celebración del examen (3 a 7 meses tras la convocatoria):** La media habitual es de unos **6 meses** desde que sale la convocatoria en el BOE (de hecho, las convocatorias recientes ya incluyen la fecha prevista del ejercicio en su propia resolución). Se espera en mayo, estudia como si fuera en mayo, si luego es más tarde, tiempo que ganas
 
