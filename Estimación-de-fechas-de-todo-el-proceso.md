@@ -22,7 +22,7 @@ La lista publicada por el tribunal es solo el primer paso; todavía queda el tr�
 
 - **Fecha estimada:** Primera quincena de diciembre o última quincena de enero
 
-Si quieres estar al tanto de cuando suceden los eventos, [puedes suscribirte a los bots que hay listados en esta pagina](https://github.com/Destinos-tai/destinos-tai-age/wiki/C%C3%B3mo-estar-al-tanto-de-las-novedades, te llegarán notificaciones al móvil cuando suceda algo en el inap)
+Si quieres estar al tanto de cuando suceden los eventos, [puedes suscribirte a los bots que hay listados en esta pagina](https://github.com/Destinos-tai/destinos-tai-age/wiki/C%C3%B3mo-estar-al-tanto-de-las-novedades), te llegarán notificaciones al móvil cuando suceda algo en el inap
 
 Cuando se publique el listado definitivo de aprobados —tras resolver empates—, aparecerá un enlace específico en la página del proceso dentro del portal del INAP ([misma página que en el paso 1](https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado-ingreso-libre-convocatoria-2025)).
 
