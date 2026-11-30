@@ -20,7 +20,7 @@ Esto es lo último que se publicó: https://sede.inap.gob.es/es/procedimientos-y
 
 ## 2. Publicación del listado definitivo 🟡 EN ESPERA
 
-- **Fecha estimada:** Primera quincena de diciembre (sujeta a los ritmos de publicación de las plantillas definitivas, sin margen de certeza absoluta).
+- **Fecha estimada:** Primera quincena de diciembre o última quincena de enero
 
 Si quieres estar al tanto de cuando suceden los eventos, puedes suscribirte a los bots que hay listados en esta pagina: https://github.com/Destinos-tai/destinos-tai-age/wiki/C%C3%B3mo-estar-al-tanto-de-las-novedades, te llegarán notificaciones al móvil cuando suceda algo en el inap
 
