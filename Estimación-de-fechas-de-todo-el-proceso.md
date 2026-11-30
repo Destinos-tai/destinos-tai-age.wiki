@@ -2,7 +2,7 @@
 
 La lista publicada por el tribunal es solo el primer paso; todavía queda el trámite oficial antes de elegir plaza. Basándonos en convocatorias anteriores (como TAI 2020-2022 y procesos paralelos de C2), esta es la hoja de ruta habitual.
 
-> **Referencia de proceso paralelo:** El seguimiento de procesos de C2 puede servir como orientación orientativa de ritmos y publicaciones.
+> **Referencia de proceso paralelo:** El seguimiento de procesos de C2 puede servir como orientación de ritmos y publicaciones.
 >
 > <img alt="Referencia del proceso de C2" src="https://github.com/user-attachments/assets/0687c60a-b98e-4e9b-bfeb-1d5d79518050" />
 
@@ -22,7 +22,7 @@ Esto es lo último que se publicó: https://sede.inap.gob.es/es/procedimientos-y
 
 - **Fecha estimada:** Primera quincena de diciembre (sujeta a los ritmos de publicación de las plantillas definitivas, sin margen de certeza absoluta).
 
-Si quieres estar al tanto de cuando suceden los eventos, puedes subscribirte a los bots que hay listados en esta pagina: https://github.com/Destinos-tai/destinos-tai-age/wiki/C%C3%B3mo-estar-al-tanto-de-las-novedades, te llegarán notificaciones al móvil cuando suceda algo en el inap
+Si quieres estar al tanto de cuando suceden los eventos, puedes suscribirte a los bots que hay listados en esta pagina: https://github.com/Destinos-tai/destinos-tai-age/wiki/C%C3%B3mo-estar-al-tanto-de-las-novedades, te llegarán notificaciones al móvil cuando suceda algo en el inap
 
 Cuando se publique el listado definitivo de aprobados —tras resolver empates—, aparecerá un enlace específico en la página del proceso dentro del portal del INAP.
 
