@@ -12,7 +12,7 @@ La lista publicada por el tribunal es solo el primer paso; todavía queda el tr�
 
 - **Seguir la web del INAP:** La lista actual no supone el nombramiento definitivo. Existen **844 plazas** y los listados publicados junto con las plantillas definitivas de respuestas incluyen este año **904 opositores**, por lo que el INAP deberá resolver los empates correspondientes.
 
-Esto es lo último que se publicó: https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado-ingreso-libre-convocatoria-2025
+[Esto es lo último que se publicó:](https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado-ingreso-libre-convocatoria-2025)
 
 <img alt="Captura de plantillas definitivas y listados en el INAP" src="https://github.com/user-attachments/assets/4a2d6b5d-1099-464d-a940-d1496b635169" />
 
@@ -24,7 +24,7 @@ Esto es lo último que se publicó: https://sede.inap.gob.es/es/procedimientos-y
 
 Si quieres estar al tanto de cuando suceden los eventos, puedes suscribirte a los bots que hay listados en esta pagina: https://github.com/Destinos-tai/destinos-tai-age/wiki/C%C3%B3mo-estar-al-tanto-de-las-novedades, te llegarán notificaciones al móvil cuando suceda algo en el inap
 
-Cuando se publique el listado definitivo de aprobados —tras resolver empates—, aparecerá un enlace específico en la página del proceso dentro del portal del INAP.
+Cuando se publique el listado definitivo de aprobados —tras resolver empates—, aparecerá un enlace específico en la página del proceso dentro del portal del INAP ([misma página que en el paso 1](https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado-ingreso-libre-convocatoria-2025)).
 
 *Ejemplo del enlace de la convocatoria anterior, esto es lo que estamos esperando que se publique:*
 
@@ -40,6 +40,8 @@ Aunque las URLs definitivas cambian en cada convocatoria, los enlaces de proceso
 
 *Ejemplo del aviso de la convocatoria anterior con la URL de destinos:*
 
+Ese párrafo aparece en el [documento que se publica en el paso anterior](https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado-ingreso-libre-convocatoria-2025), pero el contenido de la página a la que apunta, no será populado hasta un tiempo después.
+
 <img alt="Ejemplo del aviso con enlace a destinos" src="https://github.com/user-attachments/assets/b9a69a59-882c-4e94-b4de-14b38d413fcf" />
 
 - **Portal general de seguimiento (Ejemplo TAI 2020-2022):** [Ver página en Función Pública](https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/tais-2020--2021-y-2022)
@@ -51,7 +53,7 @@ Aunque las URLs definitivas cambian en cada convocatoria, los enlaces de proceso
 
 - **Horquilla orientativa:** En un escenario muy favorable, alrededor de **abril**; si el trámite se alarga, puede irse hasta **septiembre** (los plazos administrativos de este tramo son difíciles de anticipar con precisión).
 
-El nombramiento como funcionario de carrera se publica en el BOE y se enlaza en la página del proceso del INAP.
+El nombramiento como funcionario de carrera se publica en el BOE y se enlaza [en la página del proceso del INAP](https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado-ingreso-libre-convocatoria-2025).
 
 <img alt="Ejemplo de publicación del BOE de nombramientos" src="https://github.com/user-attachments/assets/6d196bc5-456a-4c0e-a8be-540de006062d" />
 
