@@ -1,12 +1,6 @@
 # 🗺️ Estimación de siguientes pasos (Post-lista de aprobados)
 
-La lista publicada por el tribunal es solo el primer paso; todavía queda el trámite oficial antes de elegir plaza. Basándonos en convocatorias anteriores (como TAI 2020-2022 y procesos paralelos de C2), esta es la hoja de ruta habitual.
 
-> **Referencia de proceso paralelo:** El seguimiento de procesos de C2 puede servir como orientación de ritmos y publicaciones.
->
-> <img alt="Referencia del proceso de C2" src="https://github.com/user-attachments/assets/0687c60a-b98e-4e9b-bfeb-1d5d79518050" />
-
----
 
 ## 1. El punto en el que estamos ahora 🟢 EN CURSO
 
@@ -60,3 +54,11 @@ El nombramiento como funcionario de carrera se publica en el BOE y se enlaza [en
 Una vez publicado este BOE, los plazos para la toma de posesión / incorporación son:
 - **15 días** si el destino está en la **misma provincia** en la que estás empadronado.
 - **30 días** si el destino está en una **provincia diferente**.
+
+## 5. Tu propia estimación con datos históricos
+
+> **Referencia de proceso paralelo:** El seguimiento de procesos de C2 puede servir como orientación de ritmos y publicaciones.
+>
+> <img alt="Referencia del proceso de C2" src="https://github.com/user-attachments/assets/0687c60a-b98e-4e9b-bfeb-1d5d79518050" />
+
+---
